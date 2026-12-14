@@ -1,0 +1,50 @@
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+h2, h4, h5 {
+    color: #243b55;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.form-control {
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+.student-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #dce9ff;
+    color: #1756a9;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.table th {
+    background-color: #eef3fa;
+    color: #243b55;
+}
+
+.delete-btn {
+    border: none;
+    background: #ffe5e5;
+    color: #dc3545;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
